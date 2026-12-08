@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Download the public datasets used in Phase 3 (resumable). Run from Iteration_3/.
+# Download the public datasets used in Phase 3 (resumable). Run from the repository root.
 # CIRA-CIC-DoHBrw-2020 must be downloaded manually via the CIC form (see README).
 set -u
 RAW="data/raw"
